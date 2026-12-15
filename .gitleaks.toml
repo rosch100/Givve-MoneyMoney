@@ -1,0 +1,14 @@
+# Gitleaks config for Givve-MoneyMoney.
+# Extends defaults; fixture transaction IDs are allowlisted.
+
+title = "Givve-MoneyMoney"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Synthetic Givve fixture transaction IDs (tests/fixtures), not API secrets"
+regexTarget = "match"
+regexes = [
+  '''(?i)tx-purchase-1''',
+]

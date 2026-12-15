@@ -8,7 +8,7 @@ useDefault = true
 
 [allowlist]
 description = "Synthetic Givve fixture transaction IDs (tests/fixtures), not API secrets"
-regexTarget = "match"
+regexTarget = "secret"
 regexes = [
-  '''(?i)tx-purchase-1''',
+  '''(?i)^tx-purchase-1$''',
 ]
